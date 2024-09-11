@@ -1,9 +1,3 @@
-Here is the "Minutes of Meeting" for the follow-up meeting where the team decides to develop a weather dashboard app and assigns responsibilities:
-
----
-
-### Minutes of Meeting
-
 **Date:** August 31, 2024  
 **Time:** 10:00 AM - 11:00 AM  
 **Attendees:** Gulshan, Ravi, Shiva  
