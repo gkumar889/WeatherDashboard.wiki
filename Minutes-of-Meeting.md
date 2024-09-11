@@ -26,7 +26,7 @@
 #### 2. **Assignment of Responsibilities**
 
    - Ravi was assigned to work on the frontend development based on his experience with React.js.
-   - The following tasks were identified for Bob to focus on the next phase of development.
+   - The following tasks were identified for Ravi to focus on the next phase of development.
 
 #### 3. **To-Do Tasks for Ravi (Frontend Development)**
 
@@ -217,9 +217,9 @@ Brainstorming session focused on easy Node.js app ideas:
 ### 5. **Next Steps**
    - **Shortlist Ideas:** Focus on To-Do List Application and Weather Dashboard for initial development.
    - **Assign Tasks:** 
-     - You: Research potential weather APIs and their usage.
-     - Bob: Outline basic features and database schema for the To-Do List App.
-     - ChatGPT: Draft initial project structures and setup guidelines.
+     - Gulshan: Research potential weather APIs and their usage.
+     - Ravi: Outline basic features and database schema for the To-Do List App.
+     - Shiva: Draft initial project structures and setup guidelines.
 
 ### 6. **Action Items**
    - Compile detailed specifications for shortlisted apps.
