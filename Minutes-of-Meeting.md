@@ -1,3 +1,86 @@
+# Meeting 04/09/2024
+
+---
+
+### Minutes of Meeting
+
+**Date:** August 31, 2024  
+**Time:** 10:00 AM - 11:00 AM  
+**Attendees:** Gulshan, Ravi, Shiva  
+**Location:** Virtual Meeting
+
+#### Agenda
+1. Review and finalize the directory structure of the Weather Dashboard app
+2. Assign tasks for the next phase of development
+3. Set milestones and deadlines for the frontend development
+
+---
+
+#### 1. **Review of Directory Structure**
+
+   - The proposed directory structure for both backend and frontend was reviewed. PR https://github.com/gkumar889/WeatherDashboard/pull/1
+   - Feedback from all attendees was considered, and minor adjustments were discussed:
+     - Agreement to keep the structure modular to facilitate collaboration.
+     - The addition of some utility components and hooks for better code organization in the frontend.
+
+   - **Decision**: The current directory structure is finalized with minor enhancements for better scalability and modularity.
+
+#### 2. **Assignment of Responsibilities**
+
+   - Ravi was assigned to work on the frontend development based on his experience with React.js.
+   - The following tasks were identified for Bob to focus on the next phase of development.
+
+#### 3. **To-Do Tasks for Ravi (Frontend Development)**
+
+   1. **Setup Basic UI and Styling**
+      - Set up a basic layout for the Weather Dashboard using a responsive grid or flexbox.
+      - Implement a global theme and consistent styling using CSS-in-JS libraries like Styled Components or a CSS framework like TailwindCSS.
+
+   2. **Develop Key Components**
+      - **`WeatherCard.jsx`**: Develop the `WeatherCard` component to display weather data for a single location. Include details like temperature, weather condition, and icons.
+      - **`WeatherAlert.jsx`**: Create the `WeatherAlert` component to show weather alerts based on user settings.
+      - **`LocationForm.jsx`**: Develop the `LocationForm` component for adding/removing locations, including validation and error handling.
+
+   3. **Integrate Weather API**
+      - Set up API integration in `weatherService.js` to fetch weather data from the backend.
+      - Use `axios` or the Fetch API to handle asynchronous requests and manage error handling gracefully.
+      - Ensure proper loading states and error messages are displayed in the UI.
+
+   4. **Implement State Management**
+      - Use React Context or Redux to manage global state for locations, weather data, and user preferences.
+      - Set up state management for weather data updates, managing multiple locations, and handling user input.
+
+   5. **Develop Custom Hooks**
+      - **`useWeatherData.js`**: Create a custom hook to fetch and manage weather data for multiple locations.
+      - Ensure the hook is reusable and can be integrated easily with other components.
+
+   6. **Design User Interaction Flows**
+      - Implement user interaction flows for adding, deleting, and viewing multiple locations.
+      - Set up weather alert management and user preferences for alert thresholds.
+
+   7. **Testing and Debugging**
+      - Write unit tests for components using a testing library like Jest or React Testing Library.
+      - Ensure proper coverage for all components, hooks, and services.
+
+   8. **Documentation**
+      - Document the frontend structure, component hierarchy, and key functionalities.
+      - Provide usage examples and developer notes for future contributions.
+
+#### 4. **Next Steps**
+
+   - Ravi will start working on the above tasks and provide regular updates on the progress.
+   - A checkpoint meeting is scheduled to review the progress on the frontend and discuss any challenges faced.
+
+#### 5. **Conclusion**
+
+   - Meeting concluded with the finalization of the directory structure and a clear plan for the next phase of frontend development.
+   - The team is excited to see the progress in the upcoming weeks.
+
+### End of Minutes
+
+---
+
+# Meeting 31/08/2024
 **Date:** August 31, 2024  
 **Time:** 10:00 AM - 11:00 AM  
 **Attendees:** Gulshan, Ravi, Shiva  
@@ -68,6 +151,8 @@
 ### End of Minutes
 
 ---
+
+# Meeting 29/08/2024
 
 Brainstorming session focused on easy Node.js app ideas:
 
