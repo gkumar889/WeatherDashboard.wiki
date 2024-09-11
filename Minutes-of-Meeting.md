@@ -2,8 +2,6 @@
 
 ---
 
-### Minutes of Meeting
-
 **Date:** August 31, 2024  
 **Time:** 10:00 AM - 11:00 AM  
 **Attendees:** Gulshan, Ravi, Shiva  
